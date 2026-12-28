@@ -30,11 +30,11 @@ java -jar morphe-desktop-<version>-all.jar patch --patches patches-<version>.mpp
 ## 🩹 Patches
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/garnajee/gngpatch/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/garnajee/gngpatch/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Free TV**](PATCHES.md#free-tv-netoqeeandroidmobile) | 3 | `3.19.0` | [`net.oqee.androidmobile`](https://play.google.com/store/apps/details?id=net.oqee.androidmobile) |
+| 1 | [**Free TV**](PATCHES.md#free-tv-netoqeeandroidmobile) | 4 | `3.19.0` | [`net.oqee.androidmobile`](https://play.google.com/store/apps/details?id=net.oqee.androidmobile) |
 <!-- PATCHES_END -->
 
 ## 🔎 How it works
